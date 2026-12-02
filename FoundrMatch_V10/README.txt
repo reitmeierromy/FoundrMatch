@@ -1,0 +1,1 @@
+FoundrMatch V10: Discover redesign. Deploy this folder to the existing Netlify project. Existing Supabase configuration retained. No SQL changes needed. Live integration not tested.
